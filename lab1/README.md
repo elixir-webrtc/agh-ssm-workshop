@@ -2,4 +2,4 @@
 
 ## Part 1
 
-[Workshop instructions (PL)](https://hackmd.io/@Jh_KMlFxTOG2nOn9NKkrbA/SkDkyMX41g)
+[Workshop instructions (PL)](https://hackmd.io/@dnsN_J0sQjyK4ReXd7AkLA/B1b370pgQe)
